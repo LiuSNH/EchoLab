@@ -1,0 +1,69 @@
+test_equal_control_and_switch_back (test_bridge.BridgeTests) ... ok
+test_missing_or_exposure_only (test_bridge.BridgeTests) ... ok
+test_single_record (test_bridge.BridgeTests) ... ok
+test_sources_balanced (test_bridge.BridgeTests) ... ok
+test_stale_profile (test_bridge.BridgeTests) ... ok
+test_ten_categories_and_exports (test_bridge.BridgeTests) ... ok
+test_artwork (test_classroom.ClassroomTests) ... ok
+test_change_in_rate_does_not_rewrite_history (test_classroom.ClassroomTests) ... ok
+test_invalid_quiz (test_classroom.ClassroomTests) ... ok
+test_invalid_undo (test_classroom.ClassroomTests) ... ok
+test_paired_comparison_and_counts (test_classroom.ClassroomTests) ... ok
+test_prediction (test_classroom.ClassroomTests) ... ok
+test_quiz_and_review (test_classroom.ClassroomTests) ... ok
+test_recent_window (test_classroom.ClassroomTests) ... ok
+test_starting_profiles (test_classroom.ClassroomTests) ... ok
+test_undo_restores_disk (test_classroom.ClassroomTests) ... ok
+test_browser_routes (test_http.LocalRun) ... 127.0.0.1 - - [16/Dec/2026 11:46:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /act HTTP/1.1" 303 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /profile.svg HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /reset HTTP/1.1" 303 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /run HTTP/1.1" 303 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /lab HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /chart.svg HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /results.csv HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /run HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /lab HTTP/1.1" 200 -
+ok
+test_bad_action (test_lab.Checks) ... ok
+test_bad_catalogue (test_lab.Checks) ... ok
+test_corrupt_history (test_lab.Checks) ... ok
+test_empty (test_lab.Checks) ... ok
+test_endpoints (test_lab.Checks) ... ok
+test_floor (test_lab.Checks) ... ok
+test_invalid (test_lab.Checks) ... ok
+test_like_restore (test_lab.Checks) ... ok
+test_limits (test_lab.Checks) ... ok
+test_missing_export (test_lab.Checks) ... ok
+test_mix (test_lab.Checks) ... ok
+test_one (test_lab.Checks) ... ok
+test_replay (test_lab.Checks) ... ok
+test_reset (test_lab.Checks) ... ok
+test_skip (test_lab.Checks) ... ok
+test_stale (test_lab.Checks) ... ok
+test_two_of_four (test_lab.Checks) ... ok
+test_uniform (test_lab.Checks) ... ok
+test_demo_and_simulation_separate_from_notebook (test_rednote.ObservationTests) ... ok
+test_export_import_preserves_order_and_duplicates (test_rednote.ObservationTests) ... ok
+test_file_size_and_number_of_records (test_rednote.ObservationTests) ... ok
+test_http_roundtrip_and_invalid_import (test_rednote.ObservationTests) ... 127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /rednote HTTP/1.1" 303 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /rednote HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /rednote.csv HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /rednote-template.csv HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /rednote HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /rednote.csv HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "POST /rednote HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 11:46:02] "GET /rednote.csv HTTP/1.1" 200 -
+ok
+test_reject_private_columns_and_partial_import (test_rednote.ObservationTests) ... ok
+test_score_and_missing_values (test_rednote.ObservationTests) ... ok
+test_source_specific_denominators (test_rednote.ObservationTests) ... ok
+test_undo_selected_source (test_rednote.ObservationTests) ... ok
+test_version_and_confirmation (test_rednote.ObservationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 1.396s
+
+OK
